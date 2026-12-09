@@ -1,11 +1,13 @@
-
 {
   "name": "llm-council",
   "version": "1.0.0",
   "description": "Multi-agent AI council with five advisors, anonymous peer review, and a final verdict.",
   "author": {
-    "name": "Sanika"
+    "name": "Marc-Andre Cleroux (@tenfoldmarc)",
+    "url": "https://github.com/tenfoldmarc"
   },
+  "homepage": "https://github.com/tenfoldmarc/llm-council-skill",
+  "repository": "https://github.com/tenfoldmarc/llm-council-skill",
   "license": "MIT",
   "icon": ".claude-plugin/icon.png"
 }

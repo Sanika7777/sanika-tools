@@ -34,7 +34,14 @@ All in one session. About 4 minutes.
 
 ## Install
 
-### Option 1 — Git clone (recommended)
+### Option 1 — Claude Code plugin
+
+```
+/plugin marketplace add Sanika7777/sanika-tools
+/plugin install llm-council@sanika-tools
+```
+
+### Option 2 — Git clone
 
 ```bash
 git clone https://github.com/tenfoldmarc/llm-council-skill ~/.claude/skills/llm-council
@@ -42,7 +49,7 @@ git clone https://github.com/tenfoldmarc/llm-council-skill ~/.claude/skills/llm-
 
 Then open Claude Code (`claude` in Terminal).
 
-### Option 2 — Manual
+### Option 3 — Manual
 
 1. Create folder `~/.claude/skills/llm-council/`
 2. Drop `SKILL.md` inside it
@@ -97,9 +104,13 @@ The council tells you things you don't want to hear. That's the feature, not a b
 - Methodology: [Andrej Karpathy's LLM Council](https://x.com/karpathy/status/1962263486196867115)
 - Adapted for Claude Code sub-agents by [@olelehmann](https://x.com/olelehmann)
 - Published as an installable skill by the community
+- Original skill: [tenfoldmarc/llm-council-skill](https://github.com/tenfoldmarc/llm-council-skill) by Marc-Andre Cleroux ([@tenfoldmarc](https://github.com/tenfoldmarc))
+- Packaged as a Claude Code plugin by [Sanika7777](https://github.com/Sanika7777); the skill itself is unchanged
 
 ---
 
 ## License
 
 MIT — do whatever you want with it.
+
+See [LICENSE](LICENSE).
