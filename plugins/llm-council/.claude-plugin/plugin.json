@@ -1,0 +1,8 @@
+{
+  "name": "llm-council",
+  "version": "1.0.0",
+  "description": "Multi-agent AI council with five advisors, anonymous peer review, and a final verdict.",
+  "author": {
+    "name": "Sanika"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "sanika-tools",
+  "description": "A collection of useful Claude Code plugins.",
+  "owner": {
+    "name": "Sanika"
+  },
+  "plugins": [
+    {
+      "name": "llm-council",
+      "source": "./plugins/llm-council",
+      "description": "Five AI advisors debate, peer-review and evaluate your decisions."
+    }
+  ]
+}
